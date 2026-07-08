@@ -18,7 +18,13 @@ Ask questions about HOA governing documents. React frontend, OpenAI answers, and
    npm run load-docs
    ```
 
-4. Run the backend and frontend (two terminals):
+4. Run the backend and frontend (two terminals, or one command):
+
+   ```bash
+   npm run dev:all
+   ```
+
+   Or in two terminals:
 
    ```bash
    npm run server
